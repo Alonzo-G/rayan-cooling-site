@@ -44,16 +44,23 @@ export const onRequestPost: PagesFunction<{ D1: D1Database }>= async ({ request,
   }
 
   // Turnstile verification (skipped only when the secret is unset, e.g. preview).
+  // Canonical hardening: token length, timeout, expected action, hostname allowlist.
   const turnstileSecret = (env as Record<string, string>).TURNSTILE_SECRET_KEY;
+  const expectedHostnames = ((env as Record<string, string>).TURNSTILE_HOSTNAMES ?? '')
+    .split(',').map((h) => h.trim()).filter(Boolean);
   if (turnstileSecret) {
+    if (token.length === 0 || token.length > 2048 || expectedHostnames.length === 0) {
+      return json(400, { status: 'error', message: 'Bot check failed. Please retry the check and submit again.' });
+    }
     try {
       const verify = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
         method: 'POST',
         headers: { 'content-type': 'application/x-www-form-urlencoded' },
+        signal: AbortSignal.timeout(10_000),
         body: new URLSearchParams({ secret: turnstileSecret, response: token }),
       });
-      const outcome = (await verify.json()) as { success?: boolean };
-      if (!outcome.success) {
+      const outcome = (await verify.json()) as { success?: boolean; action?: string; hostname?: string };
+      if (!outcome.success || outcome.action !== 'inquiry' || !expectedHostnames.includes(outcome.hostname ?? '')) {
         return json(400, { status: 'error', message: 'Bot check failed. Please retry the check and submit again.' });
       }
     } catch {
@@ -110,7 +117,7 @@ export const onRequestPost: PagesFunction<{ D1: D1Database }>= async ({ request,
         method: 'POST',
         headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
         body: JSON.stringify({
-          from: 'inquiries@domain-to-verify.invalid', // [TO VERIFY] sending domain
+          from: 'inquiries@rayanglb.com',
           to,
           subject: `New B2B inquiry: ${name} (${country})`,
           text: notifyText,

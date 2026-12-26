@@ -17,6 +17,11 @@ const RESEND_API_KEY = process.env.RESEND_API_KEY || '';
 const NOTIFY_EMAIL_TO = process.env.NOTIFY_EMAIL_TO || '';
 const NOTIFY_EMAIL_FROM = process.env.NOTIFY_EMAIL_FROM || 'inquiries@rayanglb.com';
 const LARK_WEBHOOK_URL = process.env.LARK_WEBHOOK_URL || '';
+// Canonical siteverify hardening: comma-separated expected frontend hostnames
+// (production value must NOT include localhost/127.0.0.1).
+const TURNSTILE_HOSTNAMES = (process.env.TURNSTILE_HOSTNAMES ?? '')
+  .split(',').map((h) => h.trim()).filter(Boolean);
+const EXPECTED_ACTION = 'inquiry';
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
@@ -143,14 +148,22 @@ const server = http.createServer(async (req, res) => {
 
   const token = get('cf-turnstile-response');
   if (TURNSTILE_SECRET) {
+    if (typeof token !== 'string' || token.length === 0 || token.length > 2048 || TURNSTILE_HOSTNAMES.length === 0) {
+      return json(res, 400, { status: 'error', message: 'Bot check failed. Please retry the check and submit again.' });
+    }
     try {
       const verify = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
         method: 'POST',
         headers: { 'content-type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({ secret: TURNSTILE_SECRET, response: token }),
+        signal: AbortSignal.timeout(10_000),
+        body: new URLSearchParams({
+          secret: TURNSTILE_SECRET,
+          response: token,
+          remoteip: (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || '',
+        }),
       });
       const outcome = await verify.json();
-      if (!outcome.success) {
+      if (!outcome.success || outcome.action !== EXPECTED_ACTION || !TURNSTILE_HOSTNAMES.includes(outcome.hostname)) {
         return json(res, 400, { status: 'error', message: 'Bot check failed. Please retry the check and submit again.' });
       }
     } catch {

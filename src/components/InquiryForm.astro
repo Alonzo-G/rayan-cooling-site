@@ -64,7 +64,7 @@ const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
     <input id="f-source" name="source" type="text" maxlength="200" placeholder="Optional" />
   </div>
   <div class="form-row">
-    <div class="cf-turnstile" data-sitekey={turnstileSitekey} data-theme="light"></div>
+    <div class="cf-turnstile" data-sitekey={turnstileSitekey} data-action="inquiry" data-theme="light"></div>
     <input type="hidden" name="cf-turnstile-response" id="cf-turnstile-response" />
   </div>
   <button class="btn btn-primary" type="submit">Submit Project Inquiry</button>
@@ -99,6 +99,9 @@ const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
       } catch {
         status.textContent = 'Submission failed due to a network issue. Please try again.';
       }
+      // Turnstile tokens are single-use: reset the widget so a retry gets a fresh token.
+      const w = window as { turnstile?: { reset: (id?: string) => void } };
+      w.turnstile?.reset();
     });
   }
 </script>
