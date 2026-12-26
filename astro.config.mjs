@@ -5,5 +5,9 @@ export default defineConfig({
   site: 'https://www.rayanglb.com',
   trailingSlash: 'always',
   format: 'directory',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      lastmod: new Date(),
+    }),
+  ],
 });
