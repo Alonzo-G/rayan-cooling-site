@@ -20,8 +20,34 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props;
+const siteUrl = 'https://www.rayanglb.com';
+const productJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: p.title,
+  description: p.description,
+  url: `${siteUrl}/${p.slug}/`,
+  brand: { '@type': 'Brand', name: 'RAYAN COOLING' },
+});
+const faqJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: p.faqs.map((f: { q: string; a: string }) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+});
+const breadcrumbJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+    { '@type': 'ListItem', position: 2, name: p.title, item: `${siteUrl}/${p.slug}/` },
+  ],
+});
 ---
-<BaseLayout title={`${p.title} for B2B Programs | RAYAN COOLING`} description={p.description}>
+<BaseLayout title={`${p.title} for B2B Programs | RAYAN COOLING`} description={p.description} jsonLd={[productJsonLd, faqJsonLd, breadcrumbJsonLd]}>
   <Header />
   <main id="main">
     <section class="section hero" style="padding-block: clamp(48px, 7vw, 90px);">
