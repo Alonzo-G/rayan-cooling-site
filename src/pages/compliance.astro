@@ -1,0 +1,57 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="Compliance Documentation by Project | RAYAN COOLING"
+  description="Understand how compliance documents are scoped for B2B cooling programs. Confirm all required documents by SKU and destination market before review."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 90px);">
+      <div class="container">
+        <p class="eyebrow">Compliance</p>
+        <h1 style="max-width: 26ch;">Compliance Documentation Scoped by SKU and Market</h1>
+        <p class="lead" style="margin-top: 20px;">Required documents depend on the SKU, material and packaging inputs, intended use, destination market, sales channel, and project role. Confirm the document list before relying on any statement.</p>
+        <div class="hero-cta" style="margin-top: 28px;">
+          <a class="btn btn-primary" href="/contact/">Request the Document List</a>
+          <a class="btn btn-secondary" href="/contact/">Start a Project Inquiry</a>
+        </div>
+        <p class="meta" style="margin-top: 20px;">Compliance documentation list subject to verification.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack" style="gap: 40px;">
+        <div style="max-width: 40ch;"><p class="eyebrow">Process</p><h2>Four-step document confirmation</h2></div>
+        <div class="steps">
+          <div class="step"><span class="step-no">01</span><h3>Define the SKU and intended use</h3></div>
+          <div class="step"><span class="step-no">02</span><h3>Confirm the destination market and channel</h3></div>
+          <div class="step"><span class="step-no">03</span><h3>Agree the required document list and language</h3></div>
+          <div class="step"><span class="step-no">04</span><h3>Review document scope, ownership, and validity before commitment</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h2 style="font-size: 28px;">Document category cards</h2>
+          <ul style="color: var(--muted); line-height: 1.9; padding-left: 20px; margin: 12px 0 0;">
+            <li>Product specification and material information [TO VERIFY]</li>
+            <li>Performance or test documentation [TO VERIFY]</li>
+            <li>Label, packaging, and artwork review [TO VERIFY]</li>
+            <li>Destination-market document list [TO VERIFY]</li>
+            <li>Responsibility matrix for document review and updates [TO VERIFY]</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2 style="font-size: 28px;">No document promise before scope review</h2>
+          <p style="color: var(--muted); margin-top: 12px;">Documents available upon request. Confirmed by SKU and destination market. Compliance documentation list subject to verification. Do not treat any generic page statement as confirmation that a specific document is available.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

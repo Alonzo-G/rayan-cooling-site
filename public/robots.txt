@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# AI crawlers may read the site; llms.txt provides a structured overview.
+Sitemap: https://domain-to-verify.invalid/sitemap-index.xml

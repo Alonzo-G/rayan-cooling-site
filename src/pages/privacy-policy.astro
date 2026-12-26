@@ -1,0 +1,47 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+const meta = { version: 'draft-v1', effectiveAt: '[TO VERIFY]', approved: false };
+---
+<BaseLayout
+  title="Privacy Policy | RAYAN COOLING"
+  description="How inquiry data submitted through this website is collected, used, stored, and handled. Draft pending legal review."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 70px);">
+      <div class="container">
+        <p class="eyebrow">Legal · Draft pending review</p>
+        <h1>Privacy Policy</h1>
+        <p class="meta" style="margin-top: 12px;">Version: {meta.version} · Effective date: {meta.effectiveAt} · This page has not completed legal review and must not be published as-is.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top: 0;">
+      <div class="container" style="max-width: 760px;">
+        <div class="card">
+          <h2>1. What we collect</h2>
+          <p style="color: var(--muted);">When you submit a project inquiry form, we collect the fields you provide: name, business email, company name, country or region, buyer type, product categories of interest, project description, and document requirements. We also collect the submission timestamp.</p>
+          <p style="color: var(--muted); margin-top: 12px;">[TO VERIFY] Final data inventory and any analytics cookies used must be confirmed before publication.</p>
+        </div>
+        <div class="card">
+          <h2>2. How we use it</h2>
+          <p style="color: var(--muted);">Inquiry data is used only to review and respond to your project request. Submitting the form does not create a contract, order, price commitment, or delivery promise.</p>
+        </div>
+        <div class="card">
+          <h2>3. Storage and sharing</h2>
+          <p style="color: var(--muted);">Inquiry records are stored in a controlled database and forwarded to designated internal recipients. [TO VERIFY] Data processors (hosting, database, email delivery), retention period, and cross-border transfer basis must be confirmed with the final service configuration before publication.</p>
+        </div>
+        <div class="card">
+          <h2>4. Your rights</h2>
+          <p style="color: var(--muted);">You may request access, correction, or deletion of your inquiry data by contacting us. [TO VERIFY] The verified contact channel and jurisdiction-specific rights statements (e.g., GDPR, CCPA) must be confirmed before publication.</p>
+        </div>
+        <div class="card">
+          <h2>5. Contact</h2>
+          <p style="color: var(--muted);">Business email and registered entity details: [TO VERIFY].</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

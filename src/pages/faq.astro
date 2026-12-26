@@ -1,0 +1,42 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="B2B Cooling Product FAQ and Spec Guidance | RAYAN COOLING"
+  description="Find clear answers to common B2B cooling questions about destination markets, specifications, samples, packaging, documentation, and commercial terms."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 90px);">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+        <h1 style="max-width: 26ch;">Questions to Confirm Before a Project Commitment</h1>
+        <p class="lead" style="margin-top: 20px;">Use these answers to prepare the destination market, intended use, SKU direction, specification priorities, packaging needs, and document list for review.</p>
+        <div style="margin-top: 28px;"><a class="btn btn-primary" href="/contact/">Ask a Specification Question</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack" style="gap: 20px; max-width: 760px;">
+        {[
+          { q: 'Which destination market and channel will the SKU serve?', a: 'Confirm the market, channel, and buyer profile first; document requirements follow from this scope.' },
+          { q: 'What is the intended use and target user profile?', a: 'Define the setting, wearer or user profile, and program objective before selecting a format.' },
+          { q: 'Which SKU or format is being reviewed?', a: 'State the product direction and format so specification fields can be mapped per SKU.' },
+          { q: 'Which specification priorities and constraints must be confirmed?', a: 'List materials, dimensions, weight, care, and performance claim boundaries �?all subject to verification per SKU.' },
+          { q: 'Which packaging and private-label items need review?', a: 'Share pack format, label content, language, barcode, and private-label scope for project review.' },
+          { q: 'Which documents are required by the destination market and channel?', a: 'The document list is confirmed by SKU and destination market. Compliance documentation list subject to verification.' },
+          { q: 'What are the sample terms and approval steps?', a: 'Sample availability, terms, timing, and approval steps are [TO VERIFY] and confirmed per project.' },
+          { q: 'Which commercial and production terms remain open?', a: 'MOQ, unit terms, capacity, lead time, and delivery plan remain [TO VERIFY] until project confirmation.' },
+        ].map((f) => (
+          <div class="card">
+            <h3 style="font-size: 17px;">{f.q}</h3>
+            <p style="color: var(--muted); margin: 8px 0 0;">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

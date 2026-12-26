@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="Cookie Policy | RAYAN COOLING"
+  description="Which cookies and similar technologies this website uses, and how consent is handled. Draft pending legal review."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 70px);">
+      <div class="container">
+        <p class="eyebrow">Legal · Draft pending review</p>
+        <h1>Cookie Policy</h1>
+        <p class="meta" style="margin-top: 12px;">Version: draft-v1 · Effective date: [TO VERIFY] · This page has not completed legal review and must not be published as-is.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top: 0;">
+      <div class="container" style="max-width: 760px;">
+        <div class="card">
+          <h2>1. Analytics and consent</h2>
+          <p style="color: var(--muted);">If analytics are enabled, they load only after you consent through the consent banner, consistent with GA4 + Consent Mode v2 planning. No analytics tags run before consent.</p>
+          <p style="color: var(--muted); margin-top: 12px;">[TO VERIFY] Final analytics configuration and consent tooling must be confirmed before publication.</p>
+        </div>
+        <div class="card">
+          <h2>2. Essential functions</h2>
+          <p style="color: var(--muted);">The inquiry form uses a bot-protection token (Cloudflare Turnstile) to validate submissions. Turnstile does not set tracking cookies for this purpose. [TO VERIFY] Confirm current Turnstile behavior against its official documentation before publication.</p>
+        </div>
+        <div class="card">
+          <h2>3. Managing preferences</h2>
+          <p style="color: var(--muted);">You can change or withdraw consent at any time via the consent banner link in the footer. [TO VERIFY] Withdrawal mechanism must be implemented and tested before publication.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

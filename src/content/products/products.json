@@ -1,0 +1,182 @@
+{
+  "cooling-vests": {
+    "title": "Cooling Vests",
+    "description": "Explore B2B cooling vest programs for workwear, events, and retail lines. Confirm use case, SKU spec, packaging, and documentation needs.",
+    "slug": "cooling-vests",
+    "status": "evidence_review",
+    "cta": "Request a Vest Project Review",
+    "heroSub": "Define a cooling vest program for your destination market, wearer profile, channel, packaging format, and documentation needs before commercial terms are discussed.",
+    "secondaryCta": { "label": "Review the OEM Process", "href": "/custom-oem/" },
+    "audiences": [
+      "Workwear and uniform program buyers",
+      "Promotional and event teams",
+      "Outdoor retail and distributor product teams",
+      "Importer and private-label program owners"
+    ],
+    "reviewFields": [
+      "Wearer profile and intended setting",
+      "Vest format, closure, fit logic, and size range",
+      "Material composition, weight, dimensions, and care requirements",
+      "Cooling performance claims and supporting test data",
+      "Label, hangtag, packaging, and private-label scope",
+      "Destination-market documentation requirements"
+    ],
+    "modules": [
+      { "h": "Program fit", "p": "The project starts with the market, use case, wearer profile, and commercial channel �?not with an unconfirmed promise." },
+      { "h": "Specification fields", "p": "Only fields to confirm are listed; no validated temperatures, durations, weight, cycle life, or test conclusions are suggested." },
+      { "h": "Packaging and label review", "p": "Pack format, label content, language, and channel needs are treated as project-specific items." },
+      { "h": "Documentation review", "p": "Compliance documents available by project. Material and test documentation subject to confirmation." }
+    ],
+    "faqs": [
+      { "q": "What should be included in a cooling vest inquiry?", "a": "Confirm destination market, intended use, size logic, target specification, packaging direction, estimated quantity, and documentation needs." },
+      { "q": "Can specifications be tailored to a channel?", "a": "Tailoring scope is subject to verification and must be reviewed by SKU, use case, and destination market." },
+      { "q": "Are performance or test numbers available immediately?", "a": "Any material, performance, or test data is subject to confirmation and SKU-specific review." }
+    ],
+    "lastReviewed": "2026-12-25",
+    "owner": "content-lead"
+  },
+  "cooling-neck-wraps": {
+    "title": "Cooling Neck Wraps",
+    "description": "Plan cooling neck wrap programs for importers, distributors, and events. Confirm target market, use case, packaging, and documentation needs.",
+    "slug": "cooling-neck-wraps",
+    "status": "evidence_review",
+    "cta": "Discuss a Neck Wrap Program",
+    "heroSub": "Plan a neck wrap program around a defined destination market, use case, format preference, packaging approach, and documentation scope.",
+    "secondaryCta": { "label": "Review Compliance Scope", "href": "/compliance/" },
+    "audiences": [
+      "Event and promotion teams",
+      "Outdoor, travel, and seasonal retail channels",
+      "Importers and distributors",
+      "Brand teams building a focused accessory program"
+    ],
+    "reviewFields": [
+      "Intended setting and wearer or user profile",
+      "Wrap format, closure method, dimensions, and weight",
+      "Material composition and care requirements",
+      "Cooling claim wording and supporting documentation",
+      "Individual pack, multi-pack, display, and label format",
+      "Destination-market document list"
+    ],
+    "modules": [
+      { "h": "Use-case review", "p": "Separate outdoor work, events, travel retail, and promotional gifting into distinct briefs." },
+      { "h": "Specification review", "p": "Confirm format, size logic, materials, and claim boundaries before sampling or quotation." },
+      { "h": "Packaging review", "p": "Clarify retail pack, event pack, private-label, and language requirements." },
+      { "h": "Documentation review", "p": "Material and test documentation subject to confirmation. Confirmed by SKU and destination market." }
+    ],
+    "faqs": [
+      { "q": "Can one neck wrap format serve several channels?", "a": "Channel fit and format scope must be reviewed per use case, SKU specification, and destination market." },
+      { "q": "What packaging details are needed?", "a": "Share retail or event channel, pack format, label content, language, and private-label needs." },
+      { "q": "How are claims reviewed?", "a": "Claim wording and supporting documents remain subject to review and confirmation by SKU and destination market." }
+    ],
+    "lastReviewed": "2026-12-25",
+    "owner": "content-lead"
+  },
+  "cooling-seat-cushions": {
+    "title": "Cooling Seat Cushions",
+    "description": "Review cooling seat cushion formats for retail, travel, outdoor, and promotional programs. Confirm key spec, packaging, and documentation needs.",
+    "slug": "cooling-seat-cushions",
+    "status": "evidence_review",
+    "cta": "Review a Seat Cushion Spec",
+    "heroSub": "Review a seat cushion direction for retail, travel, outdoor, or promotional use, then define the SKU and documentation requirements for your market.",
+    "secondaryCta": { "label": "Read Product FAQs", "href": "/faq/" },
+    "audiences": [
+      "Travel and outdoor accessory channels",
+      "Seasonal retail programs",
+      "Automotive and commute accessory teams",
+      "Promotional and corporate gifting buyers"
+    ],
+    "reviewFields": [
+      "Seat format, dimensions, profile, and cover construction",
+      "Material composition, weight, care, and label requirements",
+      "Intended setting and compatible use context",
+      "Performance claim scope and supporting documents",
+      "Retail, travel, or promotional packaging format",
+      "Required documents by destination market"
+    ],
+    "modules": [
+      { "h": "Format review", "p": "Clarify the intended seat context, profile, packing method, and channel without asserting universal fit." },
+      { "h": "Specification review", "p": "Confirm dimensions, materials, care, and claim requirements as SKU-specific placeholders." },
+      { "h": "Channel review", "p": "Separate retail, travel, outdoor, and promotional needs, including packaging and label differences." },
+      { "h": "Documentation review", "p": "Documents available upon request. Compliance documentation list subject to verification." }
+    ],
+    "faqs": [
+      { "q": "What defines a seat cushion specification?", "a": "Format, dimensions, profile, materials, labeling, packaging, and claim requirements are confirmed per SKU." },
+      { "q": "Can a cushion program support private-label packaging?", "a": "Private-label scope and packaging requirements are subject to verification and reviewed by project." },
+      { "q": "Which documents are required?", "a": "The document list is confirmed by SKU and destination market before review." }
+    ],
+    "lastReviewed": "2026-12-25",
+    "owner": "content-lead"
+  },
+  "pet-cooling": {
+    "title": "Pet Cooling",
+    "description": "Develop pet cooling product programs for brands and channels. Confirm target market, size logic, packaging, and documentation needs by SKU.",
+    "slug": "pet-cooling",
+    "status": "evidence_review",
+    "cta": "Plan a Pet Product Line",
+    "heroSub": "Develop a pet cooling product direction with clear size logic, intended use, target channel, packaging scope, and documentation requirements.",
+    "secondaryCta": { "label": "Review Compliance Documents", "href": "/compliance/" },
+    "audiences": [
+      "Pet product brands",
+      "Pet retail chains and distributors",
+      "Seasonal pet accessory programs",
+      "Channel teams developing private-label concepts"
+    ],
+    "reviewFields": [
+      "Target user profile, size logic, and format direction",
+      "Material, construction, weight, dimensions, and care requirements",
+      "Intended use, supervision wording, and label content",
+      "Claim wording and supporting material or test documents",
+      "Retail pack, size labeling, barcode, and language needs",
+      "Destination-market documentation requirements"
+    ],
+    "modules": [
+      { "h": "Size and use-case logic", "p": "Define target size groups and use settings without making universal-fit or safety claims." },
+      { "h": "Specification review", "p": "Materials, construction, care, and performance remain subject to verification until SKU review." },
+      { "h": "Packaging and labeling", "p": "Confirm pack format, size identification, label language, and channel requirements." },
+      { "h": "Documentation review", "p": "Material and test documentation subject to confirmation. Confirmed by SKU and destination market." }
+    ],
+    "faqs": [
+      { "q": "What is needed to start a pet cooling program?", "a": "Share target market, channel, size logic, intended use, packaging direction, and documentation needs." },
+      { "q": "Are product claims fixed across SKUs?", "a": "Claim wording and supporting documents are reviewed per SKU and destination market." },
+      { "q": "Can packaging be adapted for retail?", "a": "Packaging and label scope are subject to verification and confirmed during project review." }
+    ],
+    "lastReviewed": "2026-12-25",
+    "owner": "content-lead"
+  },
+  "cold-chain-packs": {
+    "title": "Cold-Chain Packs",
+    "description": "Discuss cold-chain pack formats for B2B logistics and distribution programs. Confirm the use case, specification, packaging, and documentation.",
+    "slug": "cold-chain-packs",
+    "status": "evidence_review",
+    "cta": "Discuss a Cold-Chain Format",
+    "heroSub": "Define the shipping or distribution context first, then confirm format, specification, packaging, and documentation needs for your destination market.",
+    "secondaryCta": { "label": "Review Compliance Scope", "href": "/compliance/" },
+    "audiences": [
+      "Cold-chain logistics teams",
+      "Distribution and fulfillment programs",
+      "Temperature-sensitive shipping program buyers",
+      "Industrial and channel packaging specifiers"
+    ],
+    "reviewFields": [
+      "Shipping or distribution use case and handling context",
+      "Pack format, dimensions, weight, and construction",
+      "Material requirements and thermal performance basis",
+      "Label, outer carton, case pack, and batching needs",
+      "Required test or transport documentation",
+      "Destination-market requirements and acceptance criteria"
+    ],
+    "modules": [
+      { "h": "Use-case definition", "p": "Separate parcel, tote, cold-chain, and distribution needs before proposing a format." },
+      { "h": "Specification review", "p": "Confirm dimensions, format, materials, performance basis, and documentation as project-specific placeholders." },
+      { "h": "Packaging and handling", "p": "Clarify outer pack, labeling, storage, and handling requirements without assuming tested performance." },
+      { "h": "Documentation review", "p": "Compliance documentation list subject to verification. Documents available upon request." }
+    ],
+    "faqs": [
+      { "q": "What information is needed for a cold-chain pack review?", "a": "Confirm the shipping context, destination market, format, specification, packaging, quantity direction, and documentation needs." },
+      { "q": "Are thermal values published on this page?", "a": "No unconfirmed performance values are presented; material and test documentation are subject to confirmation." },
+      { "q": "Can a format be reviewed for a specific logistics process?", "a": "Yes, project fit is reviewed against the stated use case, handling context, and destination requirements." }
+    ],
+    "lastReviewed": "2026-12-25",
+    "owner": "content-lead"
+  }
+}

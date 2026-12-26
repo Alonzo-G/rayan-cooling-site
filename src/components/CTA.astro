@@ -1,0 +1,15 @@
+---
+// Reusable CTA pair matching the copy pack §4.
+interface Props {
+  primary?: { label: string; href: string };
+  secondary?: { label: string; href: string };
+}
+const {
+  primary = { label: 'Start a Project Inquiry', href: '/contact/' },
+  secondary = { label: 'Review Compliance Documents', href: '/compliance/' },
+} = Astro.props;
+---
+<div class="hero-cta">
+  <a class="btn btn-primary" href={primary.href}>{primary.label}</a>
+  <a class="btn btn-secondary" href={secondary.href}>{secondary.label}</a>
+</div>

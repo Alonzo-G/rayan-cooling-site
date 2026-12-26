@@ -1,0 +1,34 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="Cooling Product Insights for B2B Buyers | RAYAN COOLING"
+  description="Read B2B cooling product insights on project briefs, SKU specification, packaging, and documentation. Build a clearer inquiry before any commercial terms."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 90px);">
+      <div class="container">
+        <p class="eyebrow">Insights</p>
+        <h1 style="max-width: 26ch;">Practical Insights for B2B Cooling Product Programs</h1>
+        <p class="lead" style="margin-top: 20px;">Use these guides to prepare a clearer project brief, compare specification priorities, plan packaging, and organize documentation requests before discussing commercial terms.</p>
+        <div style="margin-top: 28px;">
+          <a class="btn btn-primary" href="/contact/">Start a Project Inquiry</a>
+          <a class="btn btn-secondary" href="/compliance/">Review Compliance Documents</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="max-width: 760px;">
+        <div class="card"><h3>Project brief guide</h3><p style="color: var(--muted);">Forthcoming �?article under evidence review. [TO VERIFY]</p></div>
+        <div class="card"><h3>SKU specification checklist</h3><p style="color: var(--muted);">Forthcoming �?article under evidence review. [TO VERIFY]</p></div>
+        <div class="card"><h3>Packaging and private-label checklist</h3><p style="color: var(--muted);">Forthcoming �?article under evidence review. [TO VERIFY]</p></div>
+        <div class="card"><h3>Destination-market document checklist</h3><p style="color: var(--muted);">Forthcoming �?article under evidence review. [TO VERIFY]</p></div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

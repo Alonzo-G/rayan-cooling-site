@@ -1,0 +1,14 @@
+---
+// Evidence badge �?five levels per dev doc v2.0 §33-49.
+type Level = 'official' | 'report' | 'estimate' | 'to-verify' | 'pre-launch';
+const labels: Record<Level, string> = {
+  official: 'Officially verified',
+  report: 'Industry report basis',
+  estimate: 'Internal estimate',
+  'to-verify': 'To be verified',
+  'pre-launch': 'Confirm before launch',
+};
+interface Props { level: Level; }
+const { level } = Astro.props;
+---
+<span class="pill" data-evidence={level}>{labels[level]}</span>

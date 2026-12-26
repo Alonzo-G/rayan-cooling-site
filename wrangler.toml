@@ -1,0 +1,15 @@
+# Cloudflare Pages + D1 config — per dev doc v2.0 §720-730
+# NOTE: for local dev only; production deploys via Cloudflare Pages Git integration.
+name = "yuanco-cooling"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "D1"
+database_name = "yuanco-inquiries"
+database_id = "TO-VERIFY-when-provisioning" # [企业待证明] create D1 in CF dashboard then fill id
+
+[vars]
+ENVIRONMENT = "preview"
+# Secrets (set via dashboard/wrangler, NEVER commit):
+# TURNSTILE_SECRET_KEY, RESEND_API_KEY, LARK_WEBHOOK_URL, NOTIFY_EMAIL_TO

@@ -1,0 +1,20 @@
+# RAYAN COOLING �?B2B cooling materials supplier site (brand name [TO VERIFY])
+
+RAYAN COOLING is a B2B supplier of cooling materials and finished cooling products
+(cooling vests, neck wraps, seat cushions, pet cooling, cold chain packs).
+This site supports project inquiry and review only �?no online sales.
+
+## Pages
+- / �?Overview, product categories, project flow
+- /cooling-vests/, /cooling-neck-wraps/, /cooling-seat-cushions/, /pet-cooling/, /cold-chain-packs/ �?category programs
+- /custom-oem/ �?custom OEM program flow
+- /factory/ �?capability review (no unverified factory claims)
+- /compliance/ �?documentation scoping by SKU and destination market
+- /faq/ �?pre-commitment questions
+- /insights/ �?buyer guides (draft)
+- /contact/ �?project inquiry form
+- /privacy-policy/, /cookie-policy/, /terms/, /refund-and-sample-policy/ �?legal (draft, pending review)
+
+## Evidence practice
+Specifications, commercial terms, sample terms, and factory claims are
+[TO VERIFY] until confirmed per SKU and destination market.

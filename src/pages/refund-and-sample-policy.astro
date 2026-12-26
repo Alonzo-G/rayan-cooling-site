@@ -1,0 +1,37 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="Refund and Sample Policy | RAYAN COOLING"
+  description="How sample requests, sample terms, and related policies are handled for B2B projects. Draft pending legal review."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 70px);">
+      <div class="container">
+        <p class="eyebrow">Legal · Draft pending review</p>
+        <h1>Refund and Sample Policy</h1>
+        <p class="meta" style="margin-top: 12px;">Version: draft-v1 · Effective date: [TO VERIFY] · This page has not completed legal review and must not be published as-is.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top: 0;">
+      <div class="container" style="max-width: 760px;">
+        <div class="card">
+          <h2>1. Sample requests</h2>
+          <p style="color: var(--muted);">Sample availability, sample terms, timing, and shipping responsibility are [TO VERIFY] and confirmed per project after scope review. This website does not publish sample prices or promise sample dispatch.</p>
+        </div>
+        <div class="card">
+          <h2>2. No online sales</h2>
+          <p style="color: var(--muted);">This website does not process consumer orders or payments. It supports B2B project inquiry and review only. Refund terms applicable to commercial transactions are defined in signed project documentation, not on this website. [TO VERIFY] Any applicable transaction policy must be drafted by qualified counsel before publication.</p>
+        </div>
+        <div class="card">
+          <h2>3. Governing documents</h2>
+          <p style="color: var(--muted);">For any confirmed project, the signed commercial agreement prevails over any statement on this website.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

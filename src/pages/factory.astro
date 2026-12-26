@@ -1,0 +1,47 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+<BaseLayout
+  title="Factory and Production Capability Review | RAYAN COOLING"
+  description="Review factory and production topics for B2B cooling programs. Confirm entity details, processes, capacity, and documentation per SKU and market."
+>
+  <Header />
+  <main id="main">
+    <section class="section hero" style="padding-block: clamp(48px, 7vw, 90px);">
+      <div class="container">
+        <p class="eyebrow">Factory &amp; Capability</p>
+        <h1 style="max-width: 24ch;">Review Capability Before You Commit</h1>
+        <p class="lead" style="margin-top: 20px;">This page separates project topics that can be discussed from facts that must be confirmed for each SKU and destination market. Entity details and production claims remain open until documented.</p>
+        <div class="hero-cta" style="margin-top: 28px;">
+          <a class="btn btn-primary" href="/contact/">Request a Capability Review</a>
+          <a class="btn btn-secondary" href="/contact/">Start a Project Inquiry</a>
+        </div>
+        <p class="meta" style="margin-top: 20px;">Factory legal name, site address, ownership, production lines, capacity, equipment, quality-control process, inspection methods, and supporting records are [TO VERIFY].</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h2 style="font-size: 28px;">Capability topics</h2>
+          <ul style="color: var(--muted); line-height: 1.9; padding-left: 20px; margin: 12px 0 0;">
+            <li>Legal entity and site identity [TO VERIFY]</li>
+            <li>Production process and equipment list [TO VERIFY]</li>
+            <li>Capacity and scheduling model [TO VERIFY]</li>
+            <li>Incoming-material and in-process controls [TO VERIFY]</li>
+            <li>Final inspection and traceability process [TO VERIFY]</li>
+            <li>Packaging, warehousing, and handover process [TO VERIFY]</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2 style="font-size: 28px;">Claims stay open until evidence is reviewed</h2>
+          <p style="color: var(--muted); margin-top: 12px;">Do not rely on generic capability statements. Confirm the legal entity, site, process, capacity, inspection method, and record format relevant to the reviewed SKU and destination market.</p>
+          <p class="meta" style="margin-top: 12px;">Documents available upon request. Confirmed by SKU and destination market. Compliance documentation list subject to verification.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
