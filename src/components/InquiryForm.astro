@@ -65,7 +65,6 @@ const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
   </div>
   <div class="form-row">
     <div class="cf-turnstile" data-sitekey={turnstileSitekey} data-action="inquiry" data-theme="light"></div>
-    <input type="hidden" name="cf-turnstile-response" id="cf-turnstile-response" />
   </div>
   <button class="btn btn-primary" type="submit">Submit Project Inquiry</button>
   <p id="form-status" class="meta" role="status" aria-live="polite"></p>
@@ -82,8 +81,11 @@ const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       status.textContent = 'Submitting...';
-      const tokenInput = document.getElementById('cf-turnstile-response') as HTMLInputElement | null;
-      if (!tokenInput?.value) {
+      // Turnstile implicit render injects its own hidden cf-turnstile-response
+      // input into the widget container, which FormData picks up. getResponse()
+      // is only used for the pre-submit presence check.
+      const w = window as { turnstile?: { getResponse?: (id?: string) => string | undefined; reset: (id?: string) => void } };
+      if (!w.turnstile?.getResponse?.()) {
         status.textContent = 'Please complete the bot check before submitting.';
         return;
       }
@@ -100,7 +102,6 @@ const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
         status.textContent = 'Submission failed due to a network issue. Please try again.';
       }
       // Turnstile tokens are single-use: reset the widget so a retry gets a fresh token.
-      const w = window as { turnstile?: { reset: (id?: string) => void } };
       w.turnstile?.reset();
     });
   }
