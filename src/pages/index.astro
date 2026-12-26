@@ -2,6 +2,10 @@
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Header from '@components/Header.astro';
 import Footer from '@components/Footer.astro';
+import imgVest from '../assets/cat-vest.png';
+import imgNeck from '../assets/cat-neck-wrap.png';
+import imgCushion from '../assets/cat-cushion.png';
+import imgCold from '../assets/cat-cold-chain.png';
 import CTA from '@components/CTA.astro';
 ---
 <BaseLayout
@@ -50,30 +54,35 @@ import CTA from '@components/CTA.astro';
         </div>
         <div class="grid-3">
           <div class="card">
+            <img src={imgVest.src} alt="Cooling vest schematic: PCM panel layout illustration" width="800" height="520" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 14px;" />
             <h3>Cooling Vests</h3>
             <p style="color: var(--muted); font-size: 15px;">For workwear, event, outdoor, and channel programs.</p>
             <p style="color: var(--muted); font-size: 14px;">Review fields: intended setting, target wearer profile, SKU specification, labeling, packaging, and documentation needs.</p>
             <a class="btn btn-secondary btn-arrow" href="/cooling-vests/" style="margin-top: 12px;">Explore Cooling Vests</a>
           </div>
           <div class="card">
+            <img src={imgNeck.src} alt="Cooling neck wrap schematic: worn-state illustration" width="800" height="520" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 14px;" />
             <h3>Cooling Neck Wraps</h3>
             <p style="color: var(--muted); font-size: 15px;">For event, travel, outdoor, and promotional programs.</p>
             <p style="color: var(--muted); font-size: 14px;">Review fields: destination market, use case, format, packaging, and SKU specification.</p>
             <a class="btn btn-secondary btn-arrow" href="/cooling-neck-wraps/" style="margin-top: 12px;">Explore Cooling Neck Wraps</a>
           </div>
           <div class="card">
+            <img src={imgCushion.src} alt="Cooling seat cushion schematic: top view illustration" width="800" height="520" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 14px;" />
             <h3>Cooling Seat Cushions</h3>
             <p style="color: var(--muted); font-size: 15px;">For retail, travel, outdoor, and seasonal programs.</p>
             <p style="color: var(--muted); font-size: 14px;">Review fields: seat format, target channel, packaging, labeling, and documentation needs.</p>
             <a class="btn btn-secondary btn-arrow" href="/cooling-seat-cushions/" style="margin-top: 12px;">Explore Cooling Seat Cushions</a>
           </div>
           <div class="card">
+            <img src={imgCushion.src} alt="Pet cooling mat schematic illustration" width="800" height="520" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 14px;" />
             <h3>Pet Cooling</h3>
             <p style="color: var(--muted); font-size: 15px;">For pet product brands, retail channels, and seasonal programs.</p>
             <p style="color: var(--muted); font-size: 14px;">Review fields: target market, size logic, use case, packaging, and documentation requirements.</p>
             <a class="btn btn-secondary btn-arrow" href="/pet-cooling/" style="margin-top: 12px;">Explore Pet Cooling</a>
           </div>
           <div class="card">
+            <img src={imgCold.src} alt="Cold chain pack schematic: panel stack illustration" width="800" height="520" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 14px;" />
             <h3>Cold-Chain Packs</h3>
             <p style="color: var(--muted); font-size: 15px;">For shipping, distribution, and temperature-sensitive logistics programs.</p>
             <p style="color: var(--muted); font-size: 14px;">Review fields: format, use case, destination market, packaging, and specification needs.</p>
