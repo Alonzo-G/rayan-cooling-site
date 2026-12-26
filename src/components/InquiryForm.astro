@@ -1,11 +1,13 @@
 ---
 // B2B inquiry form. Fields match the copy pack (section 2) and the
-// /api/inquiry Pages Function contract. No client framework �?a small
+// /api/inquiry Pages Function contract. No client framework —a small
 // inline script handles status text and Turnstile token injection.
 interface Props {
   endpoint?: string;
 }
 const endpoint = Astro.props.endpoint ?? '/api/inquiry';
+// Turnstile explicit render: loaded only on pages that embed this form.
+const turnstileSitekey = '0x4AAAAAAHCNL34KYuH5tXz4';
 ---
 <form id="inquiry-form" class="card" action={endpoint} method="POST" novalidate style="display: grid; gap: 18px;">
   <div class="form-row">
@@ -62,7 +64,7 @@ const endpoint = Astro.props.endpoint ?? '/api/inquiry';
     <input id="f-source" name="source" type="text" maxlength="200" placeholder="Optional" />
   </div>
   <div class="form-row">
-    <div class="cf-turnstile" data-sitekey="TO_VERIFY_TURNSTILE_SITEKEY" data-theme="light"></div>
+    <div class="cf-turnstile" data-sitekey={turnstileSitekey} data-theme="light"></div>
     <input type="hidden" name="cf-turnstile-response" id="cf-turnstile-response" />
   </div>
   <button class="btn btn-primary" type="submit">Submit Project Inquiry</button>
@@ -72,6 +74,7 @@ const endpoint = Astro.props.endpoint ?? '/api/inquiry';
     See our <a href="/privacy-policy/" style="color: var(--accent);">Privacy Policy</a>.
   </p>
 </form>
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
   const form = document.getElementById('inquiry-form') as HTMLFormElement | null;
   const status = document.getElementById('form-status');

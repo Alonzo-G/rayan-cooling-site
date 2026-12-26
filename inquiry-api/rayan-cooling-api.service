@@ -1,0 +1,20 @@
+[Unit]
+Description=RAYAN COOLING inquiry API (127.0.0.1:3007)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/rayan-cooling/api
+ExecStart=/usr/bin/node server.mjs
+Environment=PORT=3007
+Environment=DATA_DIR=/var/www/rayan-cooling/data
+# Set these later (systemctl edit rayan-cooling-api) after accounts are created:
+# Environment=TURNSTILE_SECRET_KEY=...
+# Environment=RESEND_API_KEY=...
+# Environment=NOTIFY_EMAIL_TO=...
+# Environment=LARK_WEBHOOK_URL=...
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

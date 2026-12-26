@@ -5,3 +5,7 @@ dist/
 *.log
 .env
 .env.*
+
+# build artifacts
+rayan-cooling-dist.tar.gz
+*.tar.gz

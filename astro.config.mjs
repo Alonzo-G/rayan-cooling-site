@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://domain-to-verify.invalid', // [TO VERIFY] replace with final domain
+  site: 'https://www.rayanglb.com',
   trailingSlash: 'always',
   format: 'directory',
   integrations: [sitemap()],
